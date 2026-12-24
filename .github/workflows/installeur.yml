@@ -1,0 +1,41 @@
+name: Installeur Windows
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Numéro de version, par exemple 1.0.0
+        required: true
+        default: 1.0.0
+permissions:
+  contents: write
+jobs:
+  fabriquer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run exe
+      - name: Essai de lancement sous Windows
+        continue-on-error: true
+        shell: pwsh
+        env:
+          JOJO_TEST: ${{ runner.temp }}\essai.json
+        run: |
+          Start-Process -Wait "resultat\Jojo Strike-win32-x64\Jojo Strike.exe" -ArgumentList "--enable-unsafe-swiftshader"
+          Get-Content $env:JOJO_TEST
+      - name: Installeur
+        shell: pwsh
+        run: |
+          choco install nsis -y --no-progress
+          & "${env:ProgramFiles(x86)}\NSIS\makensis.exe" installeur.nsi
+      - name: Mise en téléchargement
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          $notes = "Installeur Windows 10 et 11, 64 bits. Le jeu n'est pas signé : si Windows affiche un avertissement, choisir Informations complémentaires, puis Exécuter quand même."
+          gh release create "v$env:VERSION" Jojo-Strike-Setup.exe --title "Jojo Strike $env:VERSION" --notes $notes
