@@ -4,17 +4,30 @@
 
 Slurpax a volé les gamelles et dispersé la bande. Mauvaise idée : Jojo a un hélico, un aimant, et il n'a pas mangé.
 
-Un jeu d'hélicoptère en 3D, à La Réunion, avec Jojo, Switty, Reine, Nevada, Nestor, Poutine et Belette. Tous existent vraiment.
+Un jeu d'hélicoptère en 3D, à La Réunion, avec Jojo, Switty, Reine, Nevada, Nestor, Poutine, Belette et Bringelle. Tous existent vraiment.
 
 Deux grandes cartes, douze missions et un mode Survie : la côte et son volcan, puis Les Hauts, un cirque avec ses îlets, ses cascades et ses tangues.
 
-## Nouveautés de la version 1.1
+## Nouveautés de la version 2.0
 
-- **Cyclone Garance** : évacuer les tangues sous les rafales, avec le calme de l'œil avant le retour du vent.
-- **La base secrète** : la retrouver grâce au flair de Reine.
-- **Maman Slurpax** : le duel final, ses bigoudis et son rouleau à pâtisserie.
+**À deux sur le même PC**
 
-L'installeur 1.1 s'installe par-dessus la version précédente et garde la partie en cours.
+- **Deux hélicos à l'écran** : Jojo dans le sien, Nevada dans La Mistoufle.
+- **Survie et campagne à deux**, avec croquettes, améliorations et vies partagées.
+- **Repêchage** : si l'un tombe, l'autre a quinze secondes pour le récupérer au treuil.
+- **Un seul clavier suffit** : la visée du joueur 2 est automatique. Une manette marche aussi.
+
+**Bringelle, la ninja**
+
+- Elle apparaît pendant la mission de nuit, puis suit Jojo de loin. Deux yeux dans l'ombre, une baffe, et plus personne.
+
+**Un nouveau menu**
+
+- **Missions** : on peut rejouer toutes celles déjà accomplies.
+- **Hangar** : tous les hélicos d'un coup d'œil, un pour chaque joueur.
+- **Paramètres** : difficulté, son, éclaboussures (aucune au départ), et boutons de la manette au choix, Xbox ou PlayStation.
+
+L'installeur 2.0 s'installe par-dessus la version précédente et garde la partie en cours.
 
 ## Jouer
 
@@ -33,7 +46,19 @@ L'installeur 1.1 s'installe par-dessus la version précédente et garde la parti
 | B | boutique, au-dessus de la base |
 | P, M, G | pause, son, plein écran |
 
-La manette fonctionne aussi.
+La manette fonctionne aussi. Ses boutons se règlent dans Paramètres, Manette.
+
+### À deux
+
+| Action | Joueur 1 | Joueur 2 |
+| --- | --- | --- |
+| Piloter | ZQSD | flèches |
+| Viser et tirer | souris | automatique |
+| Missile | F ou clic droit | `;` ou 1 du pavé |
+| Tonneau | Maj gauche | `:` ou 2 du pavé |
+| Treuil | Espace | `!`, Entrée ou 0 du pavé |
+
+Le bouton « J1 sans souris » donne aussi la visée automatique au joueur 1. Une manette branchée pilote le joueur 2.
 
 ## Fabriquer l'application Windows
 

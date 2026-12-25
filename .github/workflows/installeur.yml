@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: Numéro de version, par exemple 1.1.0
+        description: Numéro de version, par exemple 2.0.0
         required: true
-        default: 1.1.0
+        default: 2.0.0
 permissions:
   contents: write
 jobs:
