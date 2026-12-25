@@ -29,10 +29,10 @@ BrandingText "Jojo Strike, Opération Gamelle"
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "French"
-VIProductVersion "1.0.0.0"
+VIProductVersion "1.1.0.0"
 VIAddVersionKey /LANG=1036 "ProductName" "Jojo Strike"
 VIAddVersionKey /LANG=1036 "FileDescription" "Installation de Jojo Strike"
-VIAddVersionKey /LANG=1036 "FileVersion" "1.0.0"
+VIAddVersionKey /LANG=1036 "FileVersion" "1.1.0"
 VIAddVersionKey /LANG=1036 "LegalCopyright" "David et Claude, 2026"
 Section
   SetOutPath "$INSTDIR"
@@ -46,7 +46,7 @@ Section
   CreateShortcut "$SMPROGRAMS\Jojo Strike.lnk" "$INSTDIR\Jojo Strike.exe"
   WriteRegStr HKCU "Software\Jojo Strike" "Dossier" "$INSTDIR"
   WriteRegStr HKCU "${UN}" "DisplayName" "Jojo Strike"
-  WriteRegStr HKCU "${UN}" "DisplayVersion" "1.0.0"
+  WriteRegStr HKCU "${UN}" "DisplayVersion" "1.1.0"
   WriteRegStr HKCU "${UN}" "Publisher" "David"
   WriteRegStr HKCU "${UN}" "DisplayIcon" "$INSTDIR\Jojo Strike.exe"
   WriteRegStr HKCU "${UN}" "UninstallString" '"$INSTDIR\Desinstaller.exe"'

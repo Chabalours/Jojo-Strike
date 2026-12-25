@@ -6,6 +6,16 @@ Slurpax a volé les gamelles et dispersé la bande. Mauvaise idée : Jojo a un h
 
 Un jeu d'hélicoptère en 3D, à La Réunion, avec Jojo, Switty, Reine, Nevada, Nestor, Poutine et Belette. Tous existent vraiment.
 
+Deux grandes cartes, douze missions et un mode Survie : la côte et son volcan, puis Les Hauts, un cirque avec ses îlets, ses cascades et ses tangues.
+
+## Nouveautés de la version 1.1
+
+- **Cyclone Garance** : évacuer les tangues sous les rafales, avec le calme de l'œil avant le retour du vent.
+- **La base secrète** : la retrouver grâce au flair de Reine.
+- **Maman Slurpax** : le duel final, ses bigoudis et son rouleau à pâtisserie.
+
+L'installeur 1.1 s'installe par-dessus la version précédente et garde la partie en cours.
+
 ## Jouer
 
 - **Windows** : télécharger `Jojo-Strike-Setup.exe` dans la page Releases. Le jeu n'est pas signé, donc Windows peut afficher un avertissement au premier lancement.
