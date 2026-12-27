@@ -8,14 +8,28 @@ Un jeu d'hélicoptère en 3D, à La Réunion, avec Jojo, Switty, Reine, Nevada, 
 
 Deux grandes cartes, treize missions et un mode Survie : la côte et son volcan, puis Les Hauts, un cirque avec ses îlets, ses cascades et ses tangues.
 
+*An English summary is at the end of this page.*
+
+## Nouveautés de la version 2.2
+
+- **Échauffement** : avant la première mission, une minute pour apprendre six gestes, dont le lancer de baril. Les touches affichées sont celles du clavier ou de la manette utilisée, seul ou à deux. On peut le refaire depuis la page Missions.
+- **Jeu en français et en anglais** : la langue suit celle du navigateur ou de Windows, et se change dans Paramètres.
+
+L'installeur 2.2 s'installe par-dessus la version précédente et garde la partie en cours.
+
+## Nouveautés de la version 2.1.1
+
+- **Objectifs plus visibles** : chaque nouvel objectif s'affiche en grand, et les flèches indiquent la distance. Un repère signale la cible à l'écran.
+- **Radio plus lisible** : messages plus grands et plus longs. Une urgence ne fait plus disparaître les consignes en attente.
+- **Pause** : les derniers messages radio y sont rappelés.
+- **Ramboboche 974**, bêta testeur en chef, entre au générique.
+
 ## Nouveautés de la version 2.1
 
 - **Felcia** : une nouvelle mission, au large de la côte ouest. Une baleine à bosse est prise dans les filets de Slurpax, et son petit, Ti Plouf, s'est perdu.
 - **La mer est ouverte** au-delà de la barrière de corail.
 - **Deux manettes en même temps**, une par joueur, même de marques différentes. Chacune garde ses propres boutons, et un bouton permet d'échanger les pilotes.
 - Si une manette se débranche en vol, le jeu se met en pause.
-
-L'installeur 2.1 s'installe par-dessus la version précédente et garde la partie en cours.
 
 ## Nouveautés de la version 2.0
 
@@ -78,3 +92,24 @@ Une idée de David, réalisée par David et Claude. Felcia a été baptisée par
 Un hommage de fans à Desert Strike (1992), sans lien avec Electronic Arts.
 
 Bibliothèque three.js (licence MIT), polices Bowlby One et Barlow Semi Condensed (licence OFL). Les licences sont dans le dossier `licences`.
+
+## English
+
+Slurpax stole the food bowls and scattered the gang. Bad idea: Jojo has a chopper, a magnet, and he hasn't eaten.
+
+Jojo Strike is a 3D helicopter game set on Réunion Island: two maps, thirteen missions, a Survival mode, solo or two players on one PC. The game is in French and English (Settings, Language).
+
+- **Windows**: download `Jojo-Strike-Setup.exe` from the Releases page. The game is not signed, so Windows may show a warning the first time.
+- **Browser**: open `index.html` in Edge, Chrome or Firefox. No connection needed.
+
+| Key | Action |
+| --- | --- |
+| WASD or arrow keys | fly |
+| Mouse, left click | aim, machine gun |
+| Right click or F | missile |
+| Space | winch, then drop or throw |
+| Shift | roll |
+| B | shop, above the base |
+| P, M, G | pause, sound, full screen |
+
+An idea by David, made by David and Claude. A fan tribute to Desert Strike (1992), not affiliated with Electronic Arts.
