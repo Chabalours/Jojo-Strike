@@ -6,7 +6,16 @@ Slurpax a volé les gamelles et dispersé la bande. Mauvaise idée : Jojo a un h
 
 Un jeu d'hélicoptère en 3D, à La Réunion, avec Jojo, Switty, Reine, Nevada, Nestor, Poutine, Belette et Bringelle. Tous existent vraiment.
 
-Deux grandes cartes, douze missions et un mode Survie : la côte et son volcan, puis Les Hauts, un cirque avec ses îlets, ses cascades et ses tangues.
+Deux grandes cartes, treize missions et un mode Survie : la côte et son volcan, puis Les Hauts, un cirque avec ses îlets, ses cascades et ses tangues.
+
+## Nouveautés de la version 2.1
+
+- **Felcia** : une nouvelle mission, au large de la côte ouest. Une baleine à bosse est prise dans les filets de Slurpax, et son petit, Ti Plouf, s'est perdu.
+- **La mer est ouverte** au-delà de la barrière de corail.
+- **Deux manettes en même temps**, une par joueur, même de marques différentes. Chacune garde ses propres boutons, et un bouton permet d'échanger les pilotes.
+- Si une manette se débranche en vol, le jeu se met en pause.
+
+L'installeur 2.1 s'installe par-dessus la version précédente et garde la partie en cours.
 
 ## Nouveautés de la version 2.0
 
@@ -26,8 +35,6 @@ Deux grandes cartes, douze missions et un mode Survie : la côte et son volcan, 
 - **Missions** : on peut rejouer toutes celles déjà accomplies.
 - **Hangar** : tous les hélicos d'un coup d'œil, un pour chaque joueur.
 - **Paramètres** : difficulté, son, éclaboussures (aucune au départ), et boutons de la manette au choix, Xbox ou PlayStation.
-
-L'installeur 2.0 s'installe par-dessus la version précédente et garde la partie en cours.
 
 ## Jouer
 
@@ -58,7 +65,7 @@ La manette fonctionne aussi. Ses boutons se règlent dans Paramètres, Manette.
 | Tonneau | Maj gauche | `:` ou 2 du pavé |
 | Treuil | Espace | `!`, Entrée ou 0 du pavé |
 
-Le bouton « J1 sans souris » donne aussi la visée automatique au joueur 1. Une manette branchée pilote le joueur 2.
+Le bouton « J1 sans souris » donne aussi la visée automatique au joueur 1. Une seule manette pilote le joueur 2 ; avec deux manettes, chacun a la sienne. Le bouton « Échanger les manettes » inverse les pilotes.
 
 ## Fabriquer l'application Windows
 
@@ -66,7 +73,7 @@ Avec Node.js : `npm install`, puis `npm run exe`. L'installeur se fabrique tout 
 
 ## Crédits
 
-Une idée de David, réalisée par David et Claude. Aucun animal n'a été maltraité. Deux ont été réveillés.
+Une idée de David, réalisée par David et Claude. Felcia a été baptisée par Sacha. Aucun animal n'a été maltraité. Deux ont été réveillés.
 
 Un hommage de fans à Desert Strike (1992), sans lien avec Electronic Arts.
 
